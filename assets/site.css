@@ -1,0 +1,19 @@
+/**
+ * Basic accessibility styles 
+ */
+.focus-visible :focus {
+    outline: 2px solid blue; /* Focus highlighting */
+}
+
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    padding: 0;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0); /* Visually hide elements but still available for screen readers */
+}
+
+/* Additional styles for other features as mentioned */
+/* Add your styles here */
